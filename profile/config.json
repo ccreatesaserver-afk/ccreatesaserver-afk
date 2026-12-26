@@ -1,0 +1,121 @@
+{
+  "githubUsername": "ccreatesaserver-afk",
+  "name": "eyaleng",
+  "role": "Developer building Discord security tools and web products.",
+  "location": "Israel",
+  "photo": "profile/photo.jpg",
+  "about": [
+    {
+      "message": "Building SAC Bot — security, moderation and automation for Discord communities.",
+      "date": "today"
+    },
+    {
+      "message": "Exploring polished product interfaces, animation systems and full-stack architecture.",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped new concepts and tooling for Discord security and AutoMod.",
+      "date": "last month"
+    },
+    {
+      "message": "Started building and learning through hands-on software projects.",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Node.js",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Discord.js",
+    "Supabase",
+    "Firebase",
+    "Git",
+    "GitHub",
+    "Vercel",
+    "Three.js",
+    "GSAP",
+    "Figma"
+  ],
+  "projects": [
+    {
+      "name": "SAC Bot",
+      "url": "https://sac-bot.is-a.bot/",
+      "description": "Discord security and compliance bot focused on moderation, threat detection and server protection.",
+      "language": "JavaScript",
+      "tags": [
+        "Discord",
+        "Security",
+        "Automation"
+      ]
+    },
+    {
+      "name": "AutoMod",
+      "url": "https://github.com/ccreatesaserver-afk/auto-mod-eyaleng",
+      "description": "A configurable Discord AutoMod system with automated moderation and protection workflows.",
+      "language": "JavaScript",
+      "tags": [
+        "Discord",
+        "Moderation",
+        "Bot"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://eyaleng.vercel.app/",
+      "description": "Personal portfolio showcasing development work, experiments and selected projects.",
+      "language": "JavaScript",
+      "tags": [
+        "Portfolio",
+        "Web",
+        "Design"
+      ]
+    },
+    {
+      "name": "SAC Stats Bot",
+      "url": "https://sac-bot-web.vercel.app/statsbot/invite",
+      "description": "Companion Discord bot for viewing SAC Bot server and bot statistics.",
+      "language": "JavaScript",
+      "tags": [
+        "Discord",
+        "Analytics",
+        "Bot"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/ccreatesaserver-afk",
+    "linkedin": "",
+    "email": ""
+  },
+  "theme": {
+    "accent": "#E1141A",
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

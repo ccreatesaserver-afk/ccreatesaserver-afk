@@ -62,7 +62,7 @@
     },
     {
       "name": "Portfolio",
-      "url": "https://eyaleng.vercel.app/",
+      "url": "https://eyaleng.pages.dev",
       "description": "Personal portfolio showcasing development work, experiments and selected projects.",
       "language": "JavaScript",
       "tags": [
@@ -73,7 +73,7 @@
     },
     {
       "name": "SAC Stats Bot",
-      "url": "https://sac-bot-web.vercel.app/statsbot/invite",
+      "url": "https://https://sac-bot.is-a.bot/stats",
       "description": "Companion Discord bot for viewing SAC Bot server and bot statistics.",
       "language": "JavaScript",
       "tags": [
@@ -84,10 +84,10 @@
     }
   ],
   "links": {
-    "instagram": "",
+    "instagram": "https://www.instagram.com/eyaleng_dev/",
     "github": "https://github.com/ccreatesaserver-afk",
     "linkedin": "",
-    "email": ""
+    "email": "hi@eyaleng.is-a.dev"
   },
   "theme": {
     "accent": "#E1141A",
